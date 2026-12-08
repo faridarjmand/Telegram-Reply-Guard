@@ -1,0 +1,12 @@
+{
+  "owner_id": 10001,
+  "connection_id": "replace-with-your-business-connection-id",
+  "arm_from": 0,
+  "replies": {
+    "10002": "سلام! الان آنلاین نیستم. این پیام خودکاره؛ به محض اینکه بتونم خودم جوابت رو می‌دم."
+  },
+  "notify_owner": false,
+  "labels": {
+    "10002": "چت آزمایشی"
+  }
+}

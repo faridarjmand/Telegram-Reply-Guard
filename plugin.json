@@ -1,0 +1,14 @@
+{
+  "name": "telegram-reply-guard",
+  "version": "0.2.0",
+  "description": "Set up and test a private Telegram Business ten-minute reply guard. Dry-run first; no live account is connected by installation.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Telegram Reply Guard",
+        "shortDescription": "Test a 10-minute reply guard",
+        "longDescription": "A private setup and testing companion for a Telegram Business worker that waits ten minutes, cancels after a manual reply, and only uses approved responses in selected chats."
+      }
+    }
+  }
+}

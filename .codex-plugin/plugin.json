@@ -1,0 +1,14 @@
+{
+  "name": "telegram-reply-guard",
+  "version": "1.1.0",
+  "description": "Dry-run-first Telegram Business reply timer and private follow-up notices.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Telegram Reply Guard",
+    "shortDescription": "Wait ten minutes and keep a follow-up list.",
+    "longDescription": "Private setup and testing helper for approved Telegram Business replies. Includes an optional private notice for the owner. Does not connect an account on installation.",
+    "developerName": "Farid Arjmandmanesh",
+    "category": "Other",
+    "capabilities": []
+  }
+}
